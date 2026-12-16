@@ -1,0 +1,12 @@
+# Local tooling and caches
+.claude/
+tools/.cache*
+node_modules/
+.DS_Store
+
+# Engine candidate under development (not shipped until promoted)
+engines/v2*
+
+# Internal notes: they reveal which openings win; never publish
+CLAUDE.md
+docs/ENGINE_LOG.md
